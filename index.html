@@ -282,6 +282,29 @@ section{position:relative}
 .phones-img img{mix-blend-mode:lighten}
 .phones-img img{width:100%;height:auto;-webkit-mask-image:linear-gradient(180deg,#000 88%,transparent 100%);mask-image:linear-gradient(180deg,#000 88%,transparent 100%)}
 /* 7. Contato */
+.pydesk{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:18px;margin-top:30px;padding:18px 18px 18px 20px;border:1px solid color-mix(in srgb,var(--accent) 40%,transparent);border-radius:16px;background:color-mix(in srgb,var(--accent) 6%,transparent);max-width:760px}
+.pydesk .who{display:flex;align-items:center;gap:14px}
+.pydesk .flag{font-size:34px;line-height:1}
+.pydesk small{display:block;font-size:13px;color:var(--soft)}
+.pydesk b{font-family:var(--serif);font-weight:400;font-size:clamp(24px,4vw,32px)}
+.pyhint{margin:14px 0 0;font-size:14px;color:var(--soft)}.pyhint a{color:var(--acc);text-decoration:underline}
+.pyhow .steps3{list-style:none;margin:36px 0 0;padding:0;display:grid;gap:12px;counter-reset:s}
+.steps3 li{counter-increment:s;display:grid;grid-template-columns:auto 1fr;column-gap:16px;row-gap:4px;padding:20px;border:1px solid var(--line);border-radius:14px}
+.steps3 li::before{content:counter(s);grid-row:span 2;width:40px;height:40px;border-radius:50%;display:grid;place-items:center;background:var(--accent);color:var(--accent-ink);font-weight:700}
+.steps3 b{font-family:var(--serif);font-weight:400;font-size:22px}
+.steps3 span{color:var(--soft);font-size:15px;line-height:1.5}
+.pyhow .promo{margin-top:22px}
+@media (min-width:860px){.pyhow .steps3{grid-template-columns:repeat(3,1fr)}}
+.cteams{display:grid;gap:14px;margin-top:40px;max-width:980px}
+.cteam{display:grid;align-content:start;gap:10px;padding:24px;border:1px solid var(--line);border-radius:18px;background:color-mix(in srgb,var(--ink) 3%,transparent)}
+.cteam.py{border-color:color-mix(in srgb,var(--accent) 40%,transparent);background:color-mix(in srgb,var(--accent) 6%,transparent)}
+.cteam .ctag{margin:0;font-size:13px;font-weight:600;color:var(--acc)}
+.cteam h3{margin:0;font-family:var(--serif);font-weight:400;font-size:28px}
+.cteam .cdo{margin:0;color:var(--soft);font-size:15px;line-height:1.5}
+.cteam .cnum{font-family:var(--serif);font-size:clamp(28px,5vw,38px);font-weight:330;margin:8px 0 6px}
+.cteam .cnum small{display:block;font-family:var(--sans);font-size:12px;color:var(--soft)}
+.cteam .btn{justify-self:start}
+@media (min-width:760px){.cteams{grid-template-columns:1fr 1fr}}
 .contact{min-height:100svh;display:grid;align-content:center;overflow:hidden;text-align:left}
 .contact .h-xl{max-width:9ch}
 .clist{display:grid;gap:0;margin-top:40px;border-top:1px solid var(--line);max-width:760px}
@@ -385,7 +408,7 @@ body.vlock{overflow:hidden}
 <header class="nav" id="nav">
   <a class="logo" href="#topo" data-go="topo"><img src="logo.webp" alt="" width="36" height="36" id="navlogo"><span id="navname">PV Vendas</span></a>
   <nav class="links" aria-label="Seções">
-    <a href="#inicio" data-view="inicio">Início</a><a href="#veiculos" data-view="veiculos">Veículos</a><a href="#eletronicos" data-view="eletronicos">Eletrônicos</a><a href="#empresas" data-go="empresas">Empresas</a>
+    <a href="#inicio" data-view="inicio">Início</a><a href="#veiculos" data-view="veiculos">Veículos</a><a href="#eletronicos" data-view="eletronicos">Paraguai</a><a href="#empresas" data-go="empresas">Empresas</a>
   </nav>
   <a class="btn navcta wa" data-vic="all" data-msg="Olá! Vim pelo site." href="#">WhatsApp <span class="ar">↗</span></a>
   <button class="burger" id="burger" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="sheet"><span></span></button>
@@ -396,7 +419,7 @@ body.vlock{overflow:hidden}
   <nav>
     <a href="#inicio" data-view="inicio">Início</a>
     <a href="#veiculos" data-view="veiculos">Veículos</a>
-    <a href="#eletronicos" data-view="eletronicos"><i>Eletrônicos</i></a>
+    <a href="#eletronicos" data-view="eletronicos"><i>Produtos do Paraguai</i></a>
     <a href="#empresas" data-go="empresas">Para <i>empresas</i></a>
     <a href="#contato" data-go="contato">Contato</a>
   </nav>
@@ -441,7 +464,7 @@ body.vlock{overflow:hidden}
       </a>
       <a class="door rv" href="#eletronicos" data-view="eletronicos" style="--d:.12s">
         <span class="dimg ele"><img src="p-iphone-titanio.webp" alt="" loading="lazy"></span>
-        <span class="dtxt"><small>02</small><b>Eletrônicos</b><span>Celulares · iPad · Mac e notebooks · Fones</span><i>Ver eletrônicos →</i></span>
+        <span class="dtxt"><small>02</small><b>Produtos do Paraguai</b><span>Celulares · Apple · Notebooks · Fones · Perfumes</span><i>Ver a loja do Paraguai →</i></span>
       </a>
     </div>
   </section>
@@ -460,10 +483,28 @@ body.vlock{overflow:hidden}
 
   <!-- cabeçalho eletrônicos -->
   <section class="pad vhead" id="ehead" data-view="eletronicos" data-tone="dark" aria-labelledby="h-ehead">
-    <p class="kicker rv">PV Vendas · Eletrônicos do Paraguai</p>
-    <h1 class="h-xl split" id="h-ehead">Eletrônicos<em>.</em></h1>
-    <p class="body rv">Celulares, iPad, Mac, notebooks e mais, direto do Paraguai. Levando 2 ou mais, o preço fica ainda melhor.</p>
+    <p class="kicker rv">PV Vendas · Loja do Paraguai</p>
+    <h1 class="h-xl split" id="h-ehead">Direto do Paraguai<em>.</em></h1>
+    <p class="body rv">Celulares, Apple, notebooks, fones, perfumes e mais. Esta loja tem atendimento próprio, feito por quem está lá no Paraguai.</p>
+    <div class="pydesk rv">
+      <div class="who"><span class="flag" aria-hidden="true">🇵🇾</span><div><small>Atendimento da loja do Paraguai</small><b id="pyNum">(85) 99273-1514</b></div></div>
+      <a class="btn solid" data-vic="py" href="#">Pedir com a Vic <span class="ar">↗</span></a>
+    </div>
+    <p class="pyhint rv">Carros e motos são com a equipe de Fortaleza, na página <a href="#veiculos" data-view="veiculos">Veículos</a>.</p>
+    <h2 class="h-md rv" style="margin-top:44px">Escolha uma categoria</h2>
     <div class="tiles" id="etiles"></div>
+  </section>
+
+  <!-- paraguai: como funciona -->
+  <section class="pad pyhow" id="pycomo" data-view="eletronicos" data-tone="dark" aria-labelledby="h-pyhow">
+    <p class="kicker rv">Como pedir</p>
+    <h2 class="h-lg split" id="h-pyhow">Três passos, sem complicação.</h2>
+    <ol class="steps3">
+      <li class="rv"><b>Escolha ou mande foto</b><span>Veja as categorias aqui embaixo ou mande pra Vic a foto do produto que você quer.</span></li>
+      <li class="rv" style="--d:.08s"><b>A Vic anota</b><span>Modelo, cor, capacidade, quantidade e prazo. Leva menos de um minuto.</span></li>
+      <li class="rv" style="--d:.16s"><b>O atendente do Paraguai responde</b><span>Seu pedido chega no WhatsApp (85) 99273-1514 e ele te passa preço e disponibilidade.</span></li>
+    </ol>
+    <p class="promo rv">🔥 Levando 2 ou mais produtos, o preço fica ainda melhor.</p>
   </section>
 
   <!-- 2 -->
@@ -519,7 +560,7 @@ body.vlock{overflow:hidden}
   <!-- 5 -->
   <section class="pad py" id="paraguai" data-view="eletronicos" data-tone="dark" aria-labelledby="h-py">
     <div class="top">
-      <div><p class="kicker rv">Produtos eletrônicos · direto do Paraguai</p><h2 class="h-lg split" id="h-py">Eletrônicos <em>e Apple.</em></h2></div>
+      <div><p class="kicker rv">Loja do Paraguai · produtos</p><h2 class="h-lg split" id="h-py">Os produtos <em>por categoria.</em></h2></div>
       <div class="arrows rv"><button type="button" id="prevCat" aria-label="Categoria anterior">←</button><button type="button" id="nextCat" aria-label="Próxima categoria">→</button><span class="dots" id="catDots" aria-hidden="true"></span></div>
     </div>
     <div class="tabs" role="tablist" id="tabs" aria-label="Categorias"></div>
@@ -554,6 +595,22 @@ body.vlock{overflow:hidden}
     <p class="kicker rv">Contato</p>
     <h2 class="h-xl split" id="h-contact">Vamos fechar negócio.</h2>
     <p class="body rv" id="contactText" style="margin-top:24px"></p>
+    <div class="cteams">
+      <article class="cteam rv">
+        <p class="ctag">📍 Fortaleza</p>
+        <h3>Veículos e sites</h3>
+        <p class="cdo">Comprar, vender e trocar carros e motos, busca sob medida e sites para empresas. Negociação com o Paulo.</p>
+        <a class="cnum" data-vic="all" href="#" id="numFor"></a>
+        <a class="btn" data-vic="all" href="#">Falar com a Vic <span class="ar">↗</span></a>
+      </article>
+      <article class="cteam py rv" style="--d:.1s">
+        <p class="ctag">🇵🇾 Paraguai</p>
+        <h3>Produtos do Paraguai</h3>
+        <p class="cdo">Celulares, Apple, notebooks, fones, perfumes e acessórios. Atendimento feito direto do Paraguai.</p>
+        <a class="cnum" data-vic="py" href="#" id="numPy"></a>
+        <a class="btn" data-vic="py" href="#">Pedir com a Vic <span class="ar">↗</span></a>
+      </article>
+    </div>
     <div class="clist" id="clist"></div>
   </section>
 </main>
@@ -675,11 +732,10 @@ body.vlock{overflow:hidden}
     $('#contactText').textContent = S.contact.text;
     const fmt = n => { const d = String(n).replace(/\D/g, '').replace(/^55/, ''); return d.length >= 10 ? `(${d.slice(0, 2)}) ${d.slice(2, d.length - 4)}-${d.slice(-4)}` : n; };
     $('#clist').innerHTML = [
-      `<a data-vic="all" href="#"><span>${fmt(C.whatsapp)}</span><small>WhatsApp ↗</small></a>`,
-      C.whatsappPy ? `<a data-vic="py" href="#"><span>${fmt(C.whatsappPy)}</span><small>Paraguai ↗</small></a>` : '',
       C.instagram ? `<a target="_blank" rel="noopener" href="https://www.instagram.com/${P.esc(C.instagram)}/"><span>@${P.esc(C.instagram)}</span><small>Instagram ↗</small></a>` : '',
       `<a href="#topo" data-go="topo"><span>${P.esc(C.hours)}</span><small>${P.esc(C.city)}</small></a>`
     ].join('');
+    $('#numFor').innerHTML = `<small>WhatsApp</small>${fmt(C.whatsapp)}`; $('#numPy').innerHTML = `<small>WhatsApp</small>${fmt(C.whatsappPy || C.whatsapp)}`; $('#pyNum').textContent = fmt(C.whatsappPy || C.whatsapp);
     $('#footName').textContent = '© ' + new Date().getFullYear() + ' ' + S.brand.name;
     $('#footCity').textContent = C.city;
     $('#sheetCity').textContent = C.city;
@@ -864,7 +920,7 @@ body.vlock{overflow:hidden}
   ];
   OPTS.filter(o => o.py).forEach(o => {
     o.go = () => { const i = CATS.indexOf(o.cat); if (i >= 0) showCat(i, true); mark('#plist li a', 'paraguai', 'Toque em "Consultar" no que você quer'); };
-    o.steps = [{ k: 'Produto', q: 'Qual produto você quer? Modelo, cor e capacidade, se souber.\n📷 Tem foto? Toca no ícone de imagem aqui embaixo e me manda, que o Paulo vai atrás dele pra você!', o: () => prodsOf(o.cat).slice(0, 6) },
+    o.steps = [{ k: 'Produto', q: 'Qual produto você quer? Modelo, cor e capacidade, se souber.\n📷 Tem foto? Toca no ícone de imagem aqui embaixo e me manda, que o atendente do Paraguai vai atrás dele pra você!', o: () => prodsOf(o.cat).slice(0, 6) },
       { k: 'Detalhes', q: 'Tem preferência de cor, capacidade ou versão?', o: ['Sem preferência'] },
       { k: 'Pra quem', q: 'É pra você ou pra dar de presente? 🎁', o: ['Pra mim', 'Presente', 'Pra revender'] },
       { k: 'Quantidade', q: 'Quantas unidades?\n🔥 Levando 2 ou mais, o preço fica ainda melhor!', o: ['1', '2', '3 ou mais'] }, { k: 'Prazo', q: 'Pra quando você precisa?', o: ['O quanto antes', 'Até 15 dias', 'Sem pressa'] }];
@@ -881,9 +937,9 @@ body.vlock{overflow:hidden}
     V.log.scrollTop = 1e6;
     const S = V.st;
     if (V.mode === 'flow' && S && steps()[S.i].fotos) { vb((fs.length > 1 ? 'Recebi as imagens' : 'Recebi') + '! Ficou ótimo. 😍 Pode mandar mais ou tocar em "Já mandei".'); return; }
-    if (V.mode === 'flow' && S && S.o.py && steps()[S.i].k === 'Produto') { V.q.innerHTML = ''; S.r['Produto'] = 'Conforme a foto 📷'; S.i++; S.ack = 'Que produto lindo! 😍 O Paulo vai atrás dele pra você.'; ask(); return; }
+    if (V.mode === 'flow' && S && S.o.py && steps()[S.i].k === 'Produto') { V.q.innerHTML = ''; S.r['Produto'] = 'Conforme a foto 📷'; S.i++; S.ack = 'Que produto lindo! 😍 O atendente do Paraguai vai atrás dele pra você.'; ask(); return; }
     if (V.mode === 'flow' || V.mode === 'done') { vb('Recebi a foto! 📷 Vou colocar no resumo.', () => { if (V.mode === 'done') finish(); }); return; }
-    V.q.innerHTML = ''; vb('Que produto lindo! 😍 O Paulo vai atrás dele pra você. Só mais umas perguntinhas rápidas.', () => start(OPT_FOTO));
+    V.q.innerHTML = ''; vb('Que produto lindo! 😍 O atendente do Paraguai vai atrás dele pra você. Só mais umas perguntinhas rápidas.', () => start(OPT_FOTO));
   });
   function mark(sel, secId, label) {
     closeVic();
@@ -907,29 +963,38 @@ body.vlock{overflow:hidden}
     if (!V.nome) vb('Oi! Que bom ter você aqui. 😊 Eu sou a Vic, assistente da PV Vendas. Como posso te chamar?', () => { V.inp.placeholder = 'Seu nome'; V.inp.focus({ preventScroll: true }); V.mode = 'nome'; });
     else vb('Oi, ' + first() + '! Que bom te ver de novo. 😊', menu);
   }
-  function direct(o) { vu(o.t); V.q.innerHTML = ''; vb('Show! Vou anotar tudo pro Paulo.', () => start(o)); }
+  function direct(o) { vu(o.t); V.q.innerHTML = ''; vb('Show! Vou anotar tudo ' + (o.py ? 'pro atendente do Paraguai.' : 'pro Paulo.'), () => start(o)); }
   function route() {
     const E = V.entry, by = k => OPTS.find(o => o.k === k);
     if (E.v === 'catalogo') return vb('Que alegria ver você por aqui! 🤩 A gente cria sites e catálogos com a cara da sua empresa.', () => start(by('catalogo')));
     if (E.v === 'troca') { V.mode = 'menu'; return vb('Vamos cuidar do seu veículo! 🚗 Você quer vender ou trocar?', () => vq([{ t: 'Quero vender', f: () => direct(by('vender')) }, { t: 'Quero trocar', f: () => direct(by('trocar')) }, { t: 'Quero comprar', c: 'wide', f: () => direct(by('comprar')) }])); }
     if (E.v === 'comprar' && E.item) return vb('Ótima escolha! 😍 O ' + E.item + ' é muito procurado. Vou te fazer umas perguntinhas rápidas pra o Paulo te atender certinho.', () => start(by('comprar'), { Tipo: E.kind || 'Carro', Modelo: E.item }));
-    if (E.v === 'produto' && E.item) { const o = OPTS.find(x => x.py && x.cat === E.cat) || by('celulares'); return vb('Boa escolha! ' + E.item + ' é sucesso. 😍 Me conta só mais uns detalhes pra o Paulo separar pra você.', () => start(o, { Produto: E.item })); }
+    if (E.v === 'produto' && E.item) { const o = OPTS.find(x => x.py && x.cat === E.cat) || by('celulares'); return vb('Boa escolha! ' + E.item + ' é sucesso. 😍 Me conta só mais uns detalhes pro atendente do Paraguai separar pra você.', () => start(o, { Produto: E.item })); }
     return menuDirect();
   }
   function menuDirect() {
     const py = V.entry && V.entry.v === 'py'; V.mode = 'menu'; V.st = null; V.inp.placeholder = 'Ou escreva o que procura';
     const list = py ? OPTS.filter(o => o.py) : OPTS;
-    vb(py ? 'Quais produtos você quer? Toca numa opção e eu anoto tudo pro Paulo.\n📷 Se tiver foto do produto, manda no ícone de imagem aqui embaixo!' : 'O que você deseja? Toca numa opção que eu anoto tudo e já mando pro Paulo.', () => vq(list.map(o => ({ t: o.t, f: () => direct(o) })).concat(py ? [{ t: '📷 Mandar foto do produto', c: 'wide', f: () => $('#vImg').click() }] : []).concat([{ t: 'Prefiro falar direto no WhatsApp ↗', c: 'back', href: waLink('Olá! Vim pelo site da PV Vendas.', py ? SITE.contacts.whatsappPy : SITE.contacts.whatsapp) }])));
+    vb(py ? 'Quais produtos do Paraguai você quer? Toca numa opção e eu anoto tudo pro atendente de lá.\n📷 Se tiver foto do produto, manda no ícone de imagem aqui embaixo!' : 'O que você deseja? Toca numa opção que eu anoto tudo e mando pra pessoa certa.', () => vq(list.map(o => ({ t: o.t, f: () => direct(o) })).concat(py ? [{ t: '📷 Mandar foto do produto', c: 'wide', f: () => $('#vImg').click() }] : []).concat([{ t: 'Prefiro falar direto no WhatsApp ↗', c: 'back', href: waLink('Olá! Vim pelo site da PV Vendas.', py ? SITE.contacts.whatsappPy : SITE.contacts.whatsapp) }])));
   }
   function closeVic() { V.bg.hidden = true; document.body.classList.remove('vlock'); $('#vicOpen').classList.remove('hide'); }
   function menu() {
     if (V.entry) return route();
     V.mode = 'menu'; V.st = null; V.inp.placeholder = 'Ou escreva o que procura';
-    vb('O que você está procurando hoje?\n📷 Quer um produto do Paraguai? Me manda uma foto dele no ícone de imagem aqui embaixo que o Paulo vai atrás!', () => vq(OPTS.map(o => ({ t: o.t, f: () => { vu(o.t); pick(o); } }))));
+    vb('O que você está procurando hoje?', () => vq([
+      { t: '🚗 Carros e motos', c: 'wide', f: () => { vu('Carros e motos'); group('veh'); } },
+      { t: '🇵🇾 Produtos do Paraguai', c: 'wide', f: () => { vu('Produtos do Paraguai'); group('py'); } },
+      { t: '💻 Site para minha empresa', c: 'wide', f: () => { vu('Site para minha empresa'); pick(OPTS.find(o => o.k === 'catalogo')); } }]));
+  }
+  function group(g) {
+    V.q.innerHTML = '';
+    const list = g === 'py' ? OPTS.filter(o => o.py) : OPTS.filter(o => ['comprar', 'vender', 'trocar', 'buscar'].includes(o.k));
+    vb(g === 'py' ? 'Oba! 🇵🇾 A loja do Paraguai tem atendente próprio, lá do Paraguai mesmo. Qual categoria você quer?\n📷 Se tiver foto do produto, manda no ícone de imagem aqui embaixo!' : 'Boa! 🚗 Carros e motos são com o Paulo, aqui em Fortaleza. O que você quer fazer?',
+      () => vq(list.map(o => ({ t: o.t, f: () => { vu(o.t); pick(o); } })).concat([{ t: '↩ Voltar', c: 'back', f: () => { vu('Voltar'); menu(); } }])));
   }
   function pick(o) {
     V.q.innerHTML = '';
-    vb('Ótima escolha! Quer que eu te leve até lá pra você ver e escolher, ou já sabe o que quer e prefere que eu anote pro Paulo?', () => vq([
+    vb('Ótima escolha! Quer que eu te leve até lá pra você ver e escolher, ou já sabe o que quer e prefere que eu anote ' + (o.py ? 'pro atendente do Paraguai?' : 'pro Paulo?'), () => vq([
       { t: '📍 Me leva até lá', c: 'wide', f: () => { vu('Me leva até lá'); o.go(); } },
       { t: '✍️ Já sei o que quero', c: 'wide', f: () => { vu('Já sei o que quero'); start(o); } },
       { t: '↩ Voltar', c: 'back', f: () => { vu('Voltar'); menu(); } }]));
@@ -955,11 +1020,11 @@ body.vlock{overflow:hidden}
     if (S.i < steps().length) ask(); else finish();
   }
   function finish() {
-    const S = V.st, o = S.o, lines = ['Olá! Vim pelo site da PV Vendas (atendimento da Vic).', '', '📋 ' + o.title.toUpperCase(), 'Nome: ' + (V.nome || '-')];
+    const S = V.st, o = S.o, lines = ['Olá! Vim pelo site da PV Vendas (atendimento da Vic).', '', (o.py ? '🇵🇾 LOJA DO PARAGUAI · ' : '📋 ') + o.title.toUpperCase(), 'Nome: ' + (V.nome || '-')];
     Object.keys(S.r).forEach(k => { if (k !== 'Fotos') lines.push(k + ': ' + S.r[k]); }); if (S.r.Fotos === 'Mando depois' && !V.imgs.length) lines.push('', '📷 Mando as imagens da empresa depois.'); if (o.note) lines.push('', o.note); if (V.imgs.length) lines.push('', '📷 Tenho ' + (V.imgs.length > 1 ? V.imgs.length + ' imagens' : '1 imagem') + (o.k === 'catalogo' ? ' da empresa' : ' do produto') + ', vou mandar aqui em seguida.');
     const url = waLink(lines.join('\n'), o.py ? SITE.contacts.whatsappPy : SITE.contacts.whatsapp);
     V.mode = 'done'; V.q.innerHTML = '';
-    vb('Perfeito, ' + (first() || 'tudo certo') + '! Anotei tudo direitinho. Muito obrigada pela confiança! 💚', () => vb('Toque no botão pra mandar o resumo no WhatsApp' + (o.py ? '.' : ' pro Paulo.') + (o.k === 'vender' ? '\n📸 Já manda as fotos por lá também!' : '') + (V.imgs.length ? '\n📎 Depois é só mandar ' + (V.imgs.length > 1 ? 'as imagens' : 'a imagem') + ' na conversa' + (canPic() ? ' (pode usar o botão de compartilhar aqui embaixo).' : '.') : ''), () => vq([
+    vb('Perfeito, ' + (first() || 'tudo certo') + '! Anotei tudo direitinho. Muito obrigada pela confiança! 💚', () => vb('Toque no botão pra mandar o resumo no WhatsApp' + (o.py ? ' do atendente do Paraguai.' : ' pro Paulo.') + (o.k === 'vender' ? '\n📸 Já manda as fotos por lá também!' : '') + (V.imgs.length ? '\n📎 Depois é só mandar ' + (V.imgs.length > 1 ? 'as imagens' : 'a imagem') + ' na conversa' + (canPic() ? ' (pode usar o botão de compartilhar aqui embaixo).' : '.') : ''), () => vq([
       { t: 'Enviar resumo no WhatsApp ↗', c: 'go', href: url }].concat(canPic() ? [{ t: '📷 Compartilhar ' + (V.imgs.length > 1 ? 'as imagens' : 'a imagem') + ' no WhatsApp', c: 'wide', f: () => navigator.share({ files: V.imgs, text: 'Imagens para a PV Vendas' }).catch(() => {}) }] : []).concat([
       { t: '↩ Corrigir resposta', c: 'back', f: () => { S.i = steps().length; V.mode = 'flow'; back(); } },
       { t: 'Começar de novo', c: 'wide', f: () => { V.log.innerHTML = ''; V.imgs = []; V.entry = ''; menu(); } }]))));
